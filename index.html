@@ -1504,12 +1504,10 @@
       localStorage.setItem(STORAGE_KEY_COLS, localStorage.getItem('linkwarden_collections'));
     }
 
-    let currentLang = localStorage.getItem(STORAGE_KEY_LANG) || 'ca';
-    if (!I18N[currentLang]) currentLang = 'ca';
+    let currentLang = localStorage.getItem(STORAGE_KEY_LANG) || 'en';
+    if (!I18N[currentLang]) currentLang = 'en';
 
     let defaultCollections = [
-      { id: 'col-clinical', name: 'openEHR & Clínic', color: '#0d9488' },
-      { id: 'col-dev', name: 'Desenvolupament & IA', color: '#6366f1' },
       { id: 'col-reads', name: 'Awesome projects', color: '#ea580c' }
     ];
 
