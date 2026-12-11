@@ -880,38 +880,53 @@
   <header>
     <div class="brand" onclick="filterBy('all')">
       <!-- Kawaii Farfita Micro-Scale Optimized SVG with Dark Mode Back Outline -->
-      <svg class="brand-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
-        <!-- 1. WHITE OUTLINE / BACK LAYER -->
-        <g stroke="#ffffff" fill="#ffffff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
-          <circle cx="16" cy="1.2" r="1.8" />
-          <path
-            d="M10 6 C10 2 16 1 16 1 C16 1 22 2 22 6 H23.5 V13.5 L24.5 28 H27.5 V31.5 H4.5 V28 H7.5 L8.5 13.5 H8.5 V11 H9.5 Z" />
-        </g>
-        <!-- 2. EXISTING SVG FOREGROUND CONTENT -->
-        <polygon points="10,8.5 1,4.5 1,12.5" fill="#facc15" fill-opacity="0.55" />
-        <polygon points="22,8.5 31,4.5 31,12.5" fill="#facc15" fill-opacity="0.55" />
-        <rect x="5" y="28" width="22" height="3" rx="1.5" fill="#1e293b" />
-        <path d="M11 12H21L24 28H8L11 12Z" fill="#ffffff" stroke="#0f172a" stroke-width="2" stroke-linejoin="round" />
-        <circle cx="12.5" cy="17" r="2.2" fill="#0f172a" />
-        <circle cx="13.2" cy="16.2" r="0.8" fill="#ffffff" />
-        <circle cx="19.5" cy="17" r="2.2" fill="#0f172a" />
-        <circle cx="20.2" cy="16.2" r="0.8" fill="#ffffff" />
-        <path d="M14.5 19.5C15.2 20.8 16.8 20.8 17.5 19.5" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round" />
-        <ellipse cx="10" cy="19.5" rx="1.8" ry="1.2" fill="#fb7185" />
-        <ellipse cx="22" cy="19.5" rx="1.8" ry="1.2" fill="#fb7185" />
-        <path d="M12.5 22H19.5V30L16 27.5L12.5 30V22Z" fill="#f97316" stroke="#0f172a" stroke-width="1.6"
-          stroke-linejoin="round" />
-        <circle cx="16" cy="24.2" r="0.8" fill="#fffbeb" />
-        <rect x="9" y="11" width="14" height="2.5" rx="1" fill="#facc15" stroke="#0f172a" stroke-width="1.8"
-          stroke-linejoin="round" />
-        <rect x="11" y="6" width="10" height="5.5" rx="1" fill="#fef08a" stroke="#0f172a" stroke-width="1.8"
-          stroke-linejoin="round" />
-        <line x1="16" y1="6" x2="16" y2="11.5" stroke="#0f172a" stroke-width="1.5" />
-        <path d="M10.5 6C10.5 2.5 16 1.5 16 1.5C16 1.5 21.5 2.5 21.5 6H10.5Z" fill="#0284c7" stroke="#0f172a"
-          stroke-width="1.8" stroke-linejoin="round" />
-        <circle cx="16" cy="1.2" r="1.2" fill="#facc15" stroke="#0f172a" stroke-width="1.4" />
-      </svg>
+<svg class="brand-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <!-- 1. WHITE OUTLINE / BACK LAYER -->
+  <g stroke="#ffffff" fill="#ffffff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="16" cy="3" r="1.1" />
+    <!-- Symmetrical silhouette outline around x = 16 -->
+    <path d="M10.5 7.5 C10.5 4.2 16 3.4 16 3.4 C16 3.4 21.5 4.2 21.5 7.5 V12 H23 V14.5 L24 27 H27 V30 H5 V27 H8 L9 14.5 V12 H10.5 V7.5 Z" />
+    <!-- White outline for the light beams -->
+    <polygon points="10,10 2.5,6 2.5,14" />
+    <polygon points="22,10 29.5,6 29.5,14" />
+  </g>
 
+  <!-- 2. EXISTING SVG FOREGROUND CONTENT -->
+  <!-- Light beams -->
+  <polygon points="10,10 2.5,6 2.5,14" fill="#facc15" fill-opacity="0.55" />
+  <polygon points="22,10 29.5,6 29.5,14" fill="#facc15" fill-opacity="0.55" />
+
+  <!-- Base -->
+  <rect x="5" y="27" width="22" height="3" rx="1.5" fill="#1e293b" />
+
+  <!-- Tower body -->
+  <path d="M11 13H21L24 27H8L11 13Z" fill="#ffffff" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round" />
+
+  <!-- Face details -->
+  <circle cx="12.5" cy="17.5" r="2.2" fill="#0f172a" />
+  <circle cx="13.2" cy="16.7" r="0.8" fill="#ffffff" />
+  <circle cx="19.5" cy="17.5" r="2.2" fill="#0f172a" />
+  <circle cx="20.2" cy="16.7" r="0.8" fill="#ffffff" />
+  <path d="M14.5 20C15.2 21.3 16.8 21.3 17.5 20" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round" />
+  <ellipse cx="10" cy="20" rx="1.8" ry="1.2" fill="#fb7185" />
+  <ellipse cx="22" cy="20" rx="1.8" ry="1.2" fill="#fb7185" />
+
+  <!-- Scarf / tie -->
+  <path d="M12.5 22.5H19.5V29L16 26.8L12.5 29V22.5Z" fill="#f97316" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round" />
+  <circle cx="16" cy="24.5" r="0.8" fill="#fffbeb" />
+
+ 
+  <!-- Lantern room -->
+  <rect x="11" y="7.5" width="10" height="5" rx="1" fill="#fef08a" stroke="#0f172a" stroke-width="1.3" stroke-linejoin="round" />
+  <line x1="16" y1="7.5" x2="16" y2="12.5" stroke="#0f172a" stroke-width="1.1" />
+
+   <!-- Balcony -->
+  <rect x="9" y="12" width="14" height="2.5" rx="1" fill="#facc15" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round" />
+
+  <!-- Dome & Finial Ball -->
+  <path d="M10.5 7.5C10.5 4.2 16 3.4 16 3.4C16 3.4 21.5 4.2 21.5 7.5H10.5Z" fill="#0284c7" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round" />
+  <circle cx="16" cy="3" r="1.4" fill="#facc15" stroke="#0f172a" stroke-width="1" />
+</svg>
       <div class="brand-text">
         <h1>Far<span>fita</span></h1>
         <p id="brandTagline">El teu far de marcadors</p>
@@ -1107,32 +1122,56 @@
  <button class="card-btn" onclick="closeModal('aboutModal')">✕</button>
  </div>
  <div class="modal-body" style="text-align: center; gap: 14px;">
- <svg style="width: 80px; height: 80px; margin: 0 auto;" viewBox="0 0 32 32" fill="none">
- <!-- White outline back layer for dark mode -->
- <g stroke="#ffffff" fill="#ffffff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
- <circle cx="16" cy="1.2" r="1.8" />
- <path d="M10 6 C10 2 16 1 16 1 C16 1 22 2 22 6 H23.5 V13.5 L24.5 28 H27.5 V31.5 H4.5 V28 H7.5 L8.5 13.5 H8.5 V11 H9.5 Z" />
- </g>
- <!-- Foreground Content -->
- <polygon points="10,8.5 1,4.5 1,12.5" fill="#facc15" fill-opacity="0.55" />
- <polygon points="22,8.5 31,4.5 31,12.5" fill="#facc15" fill-opacity="0.55" />
- <rect x="5" y="28" width="22" height="3" rx="1.5" fill="#1e293b" />
- <path d="M11 12H21L24 28H8L11 12Z" fill="#ffffff" stroke="#0f172a" stroke-width="2" stroke-linejoin="round" />
- <circle cx="12.5" cy="17" r="2.2" fill="#0f172a" />
- <circle cx="13.2" cy="16.2" r="0.8" fill="#ffffff" />
- <circle cx="19.5" cy="17" r="2.2" fill="#0f172a" />
- <circle cx="20.2" cy="16.2" r="0.8" fill="#ffffff" />
- <path d="M14.5 19.5C15.2 20.8 16.8 20.8 17.5 19.5" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round" />
- <ellipse cx="10" cy="19.5" rx="1.8" ry="1.2" fill="#fb7185" />
- <ellipse cx="22" cy="19.5" rx="1.8" ry="1.2" fill="#fb7185" />
- <path d="M12.5 22H19.5V30L16 27.5L12.5 30V22Z" fill="#f97316" stroke="#0f172a" stroke-width="1.6" stroke-linejoin="round" />
- <circle cx="16" cy="24.2" r="0.8" fill="#fffbeb" />
- <rect x="9" y="11" width="14" height="2.5" rx="1" fill="#facc15" stroke="#0f172a" stroke-width="1.8" stroke-linejoin="round" />
- <rect x="11" y="6" width="10" height="5.5" rx="1" fill="#fef08a" stroke="#0f172a" stroke-width="1.8" stroke-linejoin="round" />
- <line x1="16" y1="6" x2="16" y2="11.5" stroke="#0f172a" stroke-width="1.5" />
- <path d="M10.5 6C10.5 2.5 16 1.5 16 1.5C16 1.5 21.5 2.5 21.5 6H10.5Z" fill="#0284c7" stroke="#0f172a" stroke-width="1.8" stroke-linejoin="round" />
- <circle cx="16" cy="1.2" r="1.2" fill="#facc15" stroke="#0f172a" stroke-width="1.4" />
- </svg>
+
+ <!-- Kawaii Farfita Micro-Scale Optimized SVG with Dark Mode Back Outline -->
+  <svg  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <!-- 1. WHITE OUTLINE / BACK LAYER -->
+  <g stroke="#ffffff" fill="#ffffff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="16" cy="3" r="1.1" />
+    <!-- Symmetrical silhouette outline around x = 16 -->
+    <path d="M10.5 7.5 C10.5 4.2 16 3.4 16 3.4 C16 3.4 21.5 4.2 21.5 7.5 V12 H23 V14.5 L24 27 H27 V30 H5 V27 H8 L9 14.5 V12 H10.5 V7.5 Z" />
+    <!-- White outline for the light beams -->
+    <polygon points="10,10 2.5,6 2.5,14" />
+    <polygon points="22,10 29.5,6 29.5,14" />
+  </g>
+
+  <!-- 2. EXISTING SVG FOREGROUND CONTENT -->
+  <!-- Light beams -->
+  <polygon points="10,10 2.5,6 2.5,14" fill="#facc15" fill-opacity="0.55" />
+  <polygon points="22,10 29.5,6 29.5,14" fill="#facc15" fill-opacity="0.55" />
+
+  <!-- Base -->
+  <rect x="5" y="27" width="22" height="3" rx="1.5" fill="#1e293b" />
+
+  <!-- Tower body -->
+  <path d="M11 13H21L24 27H8L11 13Z" fill="#ffffff" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round" />
+
+  <!-- Face details -->
+  <circle cx="12.5" cy="17.5" r="2.2" fill="#0f172a" />
+  <circle cx="13.2" cy="16.7" r="0.8" fill="#ffffff" />
+  <circle cx="19.5" cy="17.5" r="2.2" fill="#0f172a" />
+  <circle cx="20.2" cy="16.7" r="0.8" fill="#ffffff" />
+  <path d="M14.5 20C15.2 21.3 16.8 21.3 17.5 20" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round" />
+  <ellipse cx="10" cy="20" rx="1.8" ry="1.2" fill="#fb7185" />
+  <ellipse cx="22" cy="20" rx="1.8" ry="1.2" fill="#fb7185" />
+
+  <!-- Scarf / tie -->
+  <path d="M12.5 22.5H19.5V29L16 26.8L12.5 29V22.5Z" fill="#f97316" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round" />
+  <circle cx="16" cy="24.5" r="0.8" fill="#fffbeb" />
+
+ 
+  <!-- Lantern room -->
+  <rect x="11" y="7.5" width="10" height="5" rx="1" fill="#fef08a" stroke="#0f172a" stroke-width="1.3" stroke-linejoin="round" />
+  <line x1="16" y1="7.5" x2="16" y2="12.5" stroke="#0f172a" stroke-width="1.1" />
+
+   <!-- Balcony -->
+  <rect x="9" y="12" width="14" height="2.5" rx="1" fill="#facc15" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round" />
+
+  <!-- Dome & Finial Ball -->
+  <path d="M10.5 7.5C10.5 4.2 16 3.4 16 3.4C16 3.4 21.5 4.2 21.5 7.5H10.5Z" fill="#0284c7" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round" />
+  <circle cx="16" cy="3" r="1.4" fill="#facc15" stroke="#0f172a" stroke-width="1" />
+</svg>
+
  <h4 style="font-size: 1.25rem; font-weight: 800;">Farfita</h4>
  <p id="aboutDesc" style="font-size: 0.88rem; color: var(--text-muted); line-height: 1.5;">
  Un espai personal i domèstic per preservar els teus marcadors, notes i articles lliures de la volatilitat d'internet.
@@ -1817,7 +1856,12 @@
 
       saveStorage();
       closeModal('linkModal');
+      if (collection){
       filterBy('collection', collection);
+      }else{
+        filterBy('all');
+      }
+
       renderSidebar();
       renderLinks();
     }
@@ -2012,27 +2056,54 @@
         container.className = '';
         container.innerHTML = `
           <div class="empty-state">
-            <svg style="width: 80px; height: 80px; margin: 0 auto;" viewBox="0 0 32 32" fill="none">
-              <polygon points="10,8.5 1,4.5 1,12.5" fill="#facc15" fill-opacity="0.55"/>
-              <polygon points="22,8.5 31,4.5 31,12.5" fill="#facc15" fill-opacity="0.55"/>
-              <rect x="5" y="28" width="22" height="3" rx="1.5" fill="#1e293b"/>
-              <path d="M11 12H21L24 28H8L11 12Z" fill="#ffffff" stroke="#0f172a" stroke-width="2" stroke-linejoin="round"/>
-              <circle cx="12.5" cy="17" r="2.2" fill="#0f172a"/>
-              <circle cx="13.2" cy="16.2" r="0.8" fill="#ffffff"/>
-              <circle cx="19.5" cy="17" r="2.2" fill="#0f172a"/>
-              <circle cx="20.2" cy="16.2" r="0.8" fill="#ffffff"/>
-              <path d="M14.5 19.5C15.2 20.8 16.8 20.8 17.5 19.5" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>
-              <ellipse cx="10" cy="19.5" rx="1.8" ry="1.2" fill="#fb7185"/>
-              <ellipse cx="22" cy="19.5" rx="1.8" ry="1.2" fill="#fb7185"/>
-              <path d="M12.5 22H19.5V30L16 27.5L12.5 30V22Z" fill="#f97316" stroke="#0f172a" stroke-width="1.6" stroke-linejoin="round"/>
-              <circle cx="16" cy="24.2" r="0.8" fill="#fffbeb"/>
-              <rect x="9" y="11" width="14" height="2.5" rx="1" fill="#facc15" stroke="#0f172a" stroke-width="1.8" stroke-linejoin="round"/>
-              <rect x="11" y="6" width="10" height="5.5" rx="1" fill="#fef08a" stroke="#0f172a" stroke-width="1.8" stroke-linejoin="round"/>
-              <line x1="16" y1="6" x2="16" y2="11.5" stroke="#0f172a" stroke-width="1.5"/>
-              <path d="M10.5 6C10.5 2.5 16 1.5 16 1.5C16 1.5 21.5 2.5 21.5 6H10.5Z" fill="#0284c7" stroke="#0f172a" stroke-width="1.8" stroke-linejoin="round"/>
-              <circle cx="16" cy="1.2" r="1.2" fill="#facc15" stroke="#0f172a" stroke-width="1.4"/>
-            </svg> 
+            <!-- Kawaii Farfita Micro-Scale Optimized SVG with Dark Mode Back Outline -->
+<svg class="brand-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <!-- 1. WHITE OUTLINE / BACK LAYER -->
+  <g stroke="#ffffff" fill="#ffffff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="16" cy="3" r="1.1" />
+    <!-- Symmetrical silhouette outline around x = 16 -->
+    <path d="M10.5 7.5 C10.5 4.2 16 3.4 16 3.4 C16 3.4 21.5 4.2 21.5 7.5 V12 H23 V14.5 L24 27 H27 V30 H5 V27 H8 L9 14.5 V12 H10.5 V7.5 Z" />
+    <!-- White outline for the light beams -->
+    <polygon points="10,10 2.5,6 2.5,14" />
+    <polygon points="22,10 29.5,6 29.5,14" />
+  </g>
 
+  <!-- 2. EXISTING SVG FOREGROUND CONTENT -->
+  <!-- Light beams -->
+  <polygon points="10,10 2.5,6 2.5,14" fill="#facc15" fill-opacity="0.55" />
+  <polygon points="22,10 29.5,6 29.5,14" fill="#facc15" fill-opacity="0.55" />
+
+  <!-- Base -->
+  <rect x="5" y="27" width="22" height="3" rx="1.5" fill="#1e293b" />
+
+  <!-- Tower body -->
+  <path d="M11 13H21L24 27H8L11 13Z" fill="#ffffff" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round" />
+
+  <!-- Face details -->
+  <circle cx="12.5" cy="17.5" r="2.2" fill="#0f172a" />
+  <circle cx="13.2" cy="16.7" r="0.8" fill="#ffffff" />
+  <circle cx="19.5" cy="17.5" r="2.2" fill="#0f172a" />
+  <circle cx="20.2" cy="16.7" r="0.8" fill="#ffffff" />
+  <path d="M14.5 20C15.2 21.3 16.8 21.3 17.5 20" stroke="#0f172a" stroke-width="1.5" stroke-linecap="round" />
+  <ellipse cx="10" cy="20" rx="1.8" ry="1.2" fill="#fb7185" />
+  <ellipse cx="22" cy="20" rx="1.8" ry="1.2" fill="#fb7185" />
+
+  <!-- Scarf / tie -->
+  <path d="M12.5 22.5H19.5V29L16 26.8L12.5 29V22.5Z" fill="#f97316" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round" />
+  <circle cx="16" cy="24.5" r="0.8" fill="#fffbeb" />
+
+ 
+  <!-- Lantern room -->
+  <rect x="11" y="7.5" width="10" height="5" rx="1" fill="#fef08a" stroke="#0f172a" stroke-width="1.3" stroke-linejoin="round" />
+  <line x1="16" y1="7.5" x2="16" y2="12.5" stroke="#0f172a" stroke-width="1.1" />
+
+   <!-- Balcony -->
+  <rect x="9" y="12" width="14" height="2.5" rx="1" fill="#facc15" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round" />
+
+  <!-- Dome & Finial Ball -->
+  <path d="M10.5 7.5C10.5 4.2 16 3.4 16 3.4C16 3.4 21.5 4.2 21.5 7.5H10.5Z" fill="#0284c7" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round" />
+  <circle cx="16" cy="3" r="1.4" fill="#facc15" stroke="#0f172a" stroke-width="1" />
+</svg>
             <h3>${escapeHtml(t('emptyTitle'))}</h3>
             <p>${escapeHtml(t('emptyDesc'))}</p>
             <button class="btn btn-primary" onclick="openAddModal()">${escapeHtml(t('emptyAddBtn'))}</button>
